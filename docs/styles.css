@@ -5,7 +5,6 @@
   --surface: #fffcf6;
   --text: #1f2528;
   --muted-text: #687075;
-  --accent: #2f7d6d;
   --selection-surface: #e6e2d9;
   --line: #ded9cf;
   --shadow: 0 16px 42px rgb(50 42 28 / 8%);
@@ -17,7 +16,6 @@
     --surface: #202526;
     --text: #ece7dd;
     --muted-text: #b3b0a9;
-    --accent: #70b9a6;
     --selection-surface: #343a3b;
     --line: #393f40;
     --shadow: 0 16px 42px rgb(0 0 0 / 20%);
@@ -124,7 +122,7 @@ a {
 
 .language-picker button:focus-visible,
 a:focus-visible {
-  outline: 3px solid var(--accent);
+  outline: 3px solid var(--text);
   outline-offset: 3px;
 }
 
@@ -208,9 +206,9 @@ strong {
 }
 
 a {
-  color: var(--accent);
+  color: var(--text);
   font-weight: 700;
-  text-decoration-color: color-mix(in srgb, var(--accent) 45%, transparent);
+  text-decoration-color: var(--muted-text);
   text-underline-offset: 0.16em;
 }
 
