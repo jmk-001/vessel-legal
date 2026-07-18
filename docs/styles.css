@@ -6,7 +6,7 @@
   --text: #1f2528;
   --muted-text: #687075;
   --accent: #2f7d6d;
-  --accent-soft: #dcebe5;
+  --selection-surface: #e6e2d9;
   --line: #ded9cf;
   --shadow: 0 16px 42px rgb(50 42 28 / 8%);
 }
@@ -18,7 +18,7 @@
     --text: #ece7dd;
     --muted-text: #b3b0a9;
     --accent: #70b9a6;
-    --accent-soft: #263d38;
+    --selection-surface: #343a3b;
     --line: #393f40;
     --shadow: 0 16px 42px rgb(0 0 0 / 20%);
   }
@@ -118,8 +118,8 @@ a {
 }
 
 .language-picker button[aria-pressed="true"] {
-  background: var(--accent-soft);
-  color: var(--accent);
+  background: var(--selection-surface);
+  color: var(--text);
 }
 
 .language-picker button:focus-visible,
@@ -150,7 +150,7 @@ a:focus-visible {
 
 .eyebrow {
   margin: 0 0 8px;
-  color: var(--accent);
+  color: var(--muted-text);
   font-size: 0.72rem;
   font-weight: 800;
   letter-spacing: 0.12em;
