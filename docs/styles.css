@@ -94,6 +94,31 @@ a {
   letter-spacing: 0.02em;
 }
 
+.site-navigation {
+  display: inline-flex;
+  margin-left: auto;
+  padding: 3px;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  background: var(--surface);
+}
+
+.site-navigation a {
+  min-height: 32px;
+  padding: 6px 10px;
+  border-radius: 7px;
+  color: var(--muted-text);
+  font-size: 0.78rem;
+  font-weight: 700;
+  line-height: 1.2;
+  text-decoration: none;
+}
+
+.site-navigation a[aria-current="page"] {
+  background: var(--selection-surface);
+  color: var(--text);
+}
+
 .language-picker {
   display: inline-flex;
   padding: 3px;
@@ -179,6 +204,12 @@ h2 {
   font-size: 0.88rem;
 }
 
+.contact-intro {
+  max-width: 38rem;
+  margin: 13px 0 0;
+  color: var(--muted-text);
+}
+
 p {
   margin: 0 0 16px;
 }
@@ -203,6 +234,37 @@ li:last-child {
 
 strong {
   font-weight: 750;
+}
+
+.contact-details {
+  display: grid;
+  gap: 0;
+  margin: 0;
+  border-top: 1px solid var(--line);
+}
+
+.contact-details div {
+  display: grid;
+  grid-template-columns: minmax(96px, 0.3fr) 1fr;
+  gap: 16px;
+  padding: 15px 0;
+  border-bottom: 1px solid var(--line);
+}
+
+.contact-details dt {
+  color: var(--muted-text);
+  font-size: 0.88rem;
+  font-weight: 700;
+}
+
+.contact-details dd {
+  margin: 0;
+  font-weight: 600;
+}
+
+.return-link {
+  margin-top: 42px;
+  margin-bottom: 0;
 }
 
 a {
@@ -232,6 +294,8 @@ a {
   .header-content {
     min-height: 74px;
     gap: 12px;
+    flex-wrap: wrap;
+    padding: 12px 0;
   }
 
   .app-icon {
@@ -242,6 +306,17 @@ a {
 
   .brand-detail {
     display: none;
+  }
+
+  .site-navigation {
+    order: 3;
+    width: 100%;
+    margin-left: 0;
+  }
+
+  .site-navigation a {
+    flex: 1;
+    text-align: center;
   }
 
   .language-picker button {
@@ -264,5 +339,10 @@ a {
 
   h2 {
     margin-top: 34px;
+  }
+
+  .contact-details div {
+    grid-template-columns: 1fr;
+    gap: 3px;
   }
 }

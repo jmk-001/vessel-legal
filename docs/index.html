@@ -17,7 +17,7 @@
     <link rel="stylesheet" href="styles.css" />
     <script src="app.js" defer></script>
   </head>
-  <body>
+  <body data-page="privacy">
     <header class="site-header">
       <div class="header-content">
         <a class="brand" href="#policy" aria-label="Vessel privacy policy">
@@ -30,9 +30,25 @@
           />
           <span>
             <strong>Vessel</strong>
-            <span class="brand-detail">Privacy Policy</span>
+            <span
+              class="brand-detail"
+              data-language-label
+              data-label-en="Privacy Policy"
+              data-label-ko="개인정보 처리방침"
+            >Privacy Policy</span>
           </span>
         </a>
+        <nav class="site-navigation" aria-label="Legal pages">
+          <a
+            href="./"
+            aria-current="page"
+            data-language-label
+            data-label-en="Privacy"
+            data-label-ko="개인정보"
+          >Privacy</a>
+          <a href="contact/" data-language-label data-label-en="Contact" data-label-ko="문의"
+            >Contact</a>
+        </nav>
         <div class="language-picker" aria-label="Language">
           <button type="button" data-language="en" aria-pressed="true">English</button>
           <button type="button" data-language="ko" aria-pressed="false">한국어</button>
@@ -213,8 +229,8 @@
         <section>
           <h2>10. Contact</h2>
           <p>
-            For privacy questions, requests, or concerns, use the developer
-            contact details shown on Vessel’s App Store or Google Play listing.
+            For privacy questions, requests, or concerns, visit our
+            <a href="contact/">contact page</a>.
           </p>
         </section>
       </article>
@@ -377,16 +393,22 @@
         <section>
           <h2>10. 문의</h2>
           <p>
-            개인정보와 관련된 질문, 요청 또는 우려 사항이 있으면 Vessel의 App
-            Store 또는 Google Play 등록정보에 표시된 개발자 연락처를 이용해
-            주세요.
+            개인정보와 관련된 질문, 요청 또는 우려 사항이 있으면
+            <a href="contact/">문의 페이지</a>를 이용해 주세요.
           </p>
         </section>
       </article>
     </main>
 
     <footer class="site-footer">
-      <p>Vessel · Privacy Policy</p>
+      <p>
+        Vessel ·
+        <span
+          data-language-label
+          data-label-en="Privacy Policy"
+          data-label-ko="개인정보 처리방침"
+        >Privacy Policy</span>
+      </p>
     </footer>
   </body>
 </html>
