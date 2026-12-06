@@ -6,409 +6,280 @@
     <meta name="color-scheme" content="light dark" />
     <meta name="theme-color" media="(prefers-color-scheme: light)" content="#f6f2ea" />
     <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#151819" />
-    <meta
-      name="description"
-      content="Vessel's privacy policy, available in English and Korean."
-    />
+    <meta name="description" content="Vessel’s privacy policy for version 1.2.0 and later." />
     <title>Vessel Privacy Policy</title>
     <link rel="icon" href="assets/vessel-app-icon.png" type="image/png" sizes="1024x1024" />
-    <link rel="shortcut icon" href="assets/vessel-app-icon.png" type="image/png" />
     <link rel="apple-touch-icon" href="assets/vessel-app-icon.png" />
-    <link rel="stylesheet" href="styles.css" />
-    <script src="app.js" defer></script>
+    <link rel="stylesheet" href="styles.css?v=1.2" />
+    <script src="app.js?v=1.2" defer></script>
   </head>
-  <body data-page="privacy">
+  <body>
     <header class="site-header">
       <div class="header-content">
-        <a class="brand" href="#policy" aria-label="Vessel privacy policy">
-          <img
-            class="app-icon"
-            src="assets/vessel-app-icon.png"
-            width="48"
-            height="48"
-            alt="Vessel app icon"
-          />
+        <a class="brand" href="./" data-localized-link>
+          <img class="app-icon" src="assets/vessel-app-icon.png" width="48" height="48" alt="" />
           <span>
             <strong>Vessel</strong>
-            <span
-              class="brand-detail"
-              data-language-label
-              data-label-en="Privacy Policy"
-              data-label-ko="개인정보 처리방침"
-            >Privacy Policy</span>
+            <span class="brand-detail" data-language-label data-label-en="Privacy Policy" data-label-ko="개인정보 처리방침" data-label-es="Política de privacidad" data-label-ja="プライバシーポリシー" data-label-zh-hans="隐私政策" data-label-zh-hant="隱私權政策">Privacy Policy</span>
           </span>
         </a>
-        <nav class="site-navigation" aria-label="Legal pages">
-          <a
-            href="./"
-            aria-current="page"
-            data-language-label
-            data-label-en="Privacy"
-            data-label-ko="개인정보"
-          >Privacy</a>
-          <a href="contact/" data-language-label data-label-en="Contact" data-label-ko="문의"
-            >Contact</a>
+        <nav class="site-navigation">
+          <a href="./" aria-current="page" data-localized-link data-language-label data-label-en="Privacy" data-label-ko="개인정보" data-label-es="Privacidad" data-label-ja="プライバシー" data-label-zh-hans="隐私" data-label-zh-hant="隱私權">Privacy</a>
+          <a href="contact/" data-localized-link data-language-label data-label-en="Contact" data-label-ko="문의" data-label-es="Contacto" data-label-ja="お問い合わせ" data-label-zh-hans="联系方式" data-label-zh-hant="聯絡方式">Contact</a>
         </nav>
-        <div class="language-picker" aria-label="Language">
-          <button type="button" data-language="en" aria-pressed="true">English</button>
-          <button type="button" data-language="ko" aria-pressed="false">한국어</button>
+        <div class="language-picker">
+          <select id="language" aria-label="Language" data-language-label data-label-en="Language" data-label-ko="언어" data-label-es="Idioma" data-label-ja="言語" data-label-zh-hans="语言" data-label-zh-hant="語言">
+            <option value="en" lang="en">English</option>
+            <option value="ko" lang="ko">한국어</option>
+            <option value="es" lang="es">Español</option>
+            <option value="ja" lang="ja">日本語</option>
+            <option value="zh-Hans" lang="zh-Hans">简体中文</option>
+            <option value="zh-Hant" lang="zh-Hant">繁體中文</option>
+          </select>
         </div>
       </div>
     </header>
-
     <main id="policy" class="policy-shell">
-      <article class="policy" data-policy-language="en">
+      <article class="policy" data-language-section="en" lang="en">
         <header class="policy-intro">
-          <p class="eyebrow">VESSEL LEGAL</p>
-          <h1>Privacy Policy</h1>
-          <p class="updated">Last updated: July 18, 2026</p>
+          <h1>Vessel Privacy Policy</h1>
+          <p class="updated">Last updated: November 26, 2026</p>
+          <p class="policy-version">Vessel 1.2.0 and later</p>
         </header>
-
-        <section>
-          <h2>1. Who this policy applies to</h2>
-          <p>
-            This Privacy Policy applies to the Vessel mobile application (the
-            “App”). “we”, “us”, and “our” mean the developer identified in the
-            App Store or Google Play listing for Vessel.
-          </p>
-        </section>
-
-        <section>
-          <h2>2. The current version of Vessel</h2>
-          <p>
-            Vessel is an offline-first thought-recording app. The current
-            version does not offer accounts, cloud sync, or paid features. We do
-            not operate a server that stores the contents you create in Vessel.
-          </p>
-        </section>
-
-        <section>
-          <h2>3. Information stored on your device</h2>
-          <p>
-            Your thoughts and the information used to organize them are stored
-            locally on your device. This includes thought text, categories,
-            links between thoughts, searches, reminders, notification schedules,
-            and app preferences.
-          </p>
-          <p>
-            Vessel does not transmit the contents of your thoughts, searches,
-            categories, reminder text, or other writing to us or to Firebase
-            Analytics.
-          </p>
-        </section>
-
-        <section>
-          <h2>4. Features you choose to use</h2>
-          <ul>
-            <li>
-              <strong>Dictation.</strong> When you choose dictation, the App
-              requests microphone and speech-recognition access. Your device’s
-              speech-recognition service may process audio and produce text
-              under the policies of Apple, Google, or another service configured
-              on your device. Vessel does not operate that service or keep a
-              separate copy of your audio.
-            </li>
-            <li>
-              <strong>Notifications.</strong> If you enable reminders or
-              thought resurfacing, notification schedules are stored and
-              delivered locally by your device’s operating system.
-            </li>
-            <li>
-              <strong>Export, sharing, and clipboard.</strong> When you choose
-              to export, share, or copy thoughts, the selected content is
-              provided to the destination you choose, such as another app, a
-              file provider, or the device clipboard. That destination’s
-              privacy policy then applies.
-            </li>
-          </ul>
-        </section>
-
-        <section>
-          <h2>5. Usage analytics</h2>
-          <p>
-            Usage analytics is optional. Vessel collects usage analytics only
-            after you expressly choose <strong>Allow Analytics</strong> in the
-            in-app prompt or turn on <strong>Usage analytics</strong> in
-            Settings. Analytics collection is disabled by default. If you choose
-            <strong>Not Now</strong>, analytics remains disabled and we may ask
-            again after you have used Vessel for longer.
-          </p>
-          <p>
-            After you allow analytics, Vessel uses Firebase Analytics, a Google
-            service, to understand feature use and improve the App. Firebase
-            Analytics may collect basic app-usage and technical information,
-            including an app-instance identifier and information about the app
-            version, operating system, device, locale, and interactions with the
-            App.
-          </p>
-          <p>
-            After consent, the App also sends limited custom usage events, such
-            as whether a feature was opened or used, the method used to record a
-            thought, the source used to open a view, and aggregate counts of
-            thoughts or connections shown in a view. These events are designed
-            not to include thought contents, searches, category names, reminder
-            text, exported text, or voice recordings. When analytics is
-            disabled, Vessel does not send these custom analytics events and
-            Firebase Analytics collection is disabled.
-          </p>
-          <p>
-            We use analytics only to understand and improve Vessel. Vessel does
-            not display ads, sell personal information, or intentionally use
-            analytics events for advertising. Google processes Firebase Analytics
-            data under its own terms and
-            <a href="https://policies.google.com/privacy" rel="noreferrer">privacy policy</a>.
-          </p>
-          <p>
-            Analytics identifiers are pseudonymous, not anonymous: an
-            app-instance identifier can distinguish one installation of Vessel
-            from another, but we do not associate it with an account, name,
-            email address, or the contents of your thoughts.
-          </p>
-        </section>
-
-        <section>
-          <h2>6. Your choices and permissions</h2>
-          <p>
-            You can decline or revoke microphone, speech-recognition, and
-            notification permissions in your device settings. You can also
-            delete thoughts from within Vessel. Deleted thoughts remain in the
-            App’s Trash for 30 days and are permanently removed the next time
-            Vessel performs its local cleanup after that period, unless you
-            permanently delete them sooner.
-          </p>
-          <p>
-            You can choose whether to allow usage analytics in the in-app prompt.
-            You can also change your choice at any time in
-            <strong>Settings → Analytics → Usage analytics</strong>. Turning
-            this setting off stops future analytics collection; it does not
-            automatically remove analytics data collected before you turned it
-            off. If you have a privacy request about analytics data, contact the
-            developer using the contact details on the App Store or Google Play
-            listing for Vessel.
-          </p>
-        </section>
-
-        <section>
-          <h2>7. Retention and deletion</h2>
-          <p>
-            Your local content remains on your device until you edit, delete, or
-            uninstall the App. Uninstalling the App normally removes its local
-            data, although device backups, exports, and data held by other apps
-            or services may remain subject to their own settings and policies.
-          </p>
-          <p>
-            We do not keep a separate server-side copy of your local content.
-            Firebase Analytics data is retained by Google according to the
-            retention settings for our Analytics property and Google’s policies.
-            User-level and event-level Analytics data may be retained for up to
-            14 months. We can consider requests to delete Analytics data
-            associated with an app-instance identifier where applicable.
-          </p>
-        </section>
-
-        <section>
-          <h2>8. Security</h2>
-          <p>
-            Vessel keeps its primary content in the local app database on your
-            device. The security of that data also depends on your device,
-            operating-system security, backups, and the destinations you choose
-            when exporting or sharing.
-          </p>
-        </section>
-
-        <section>
-          <h2>9. Changes to this policy</h2>
-          <p>
-            If our data practices change, including if we introduce optional
-            cloud sync, accounts, or payments, we will update this policy and its
-            “Last updated” date before or when the relevant App version is
-            released.
-          </p>
-        </section>
-
-        <section>
-          <h2>10. Contact</h2>
-          <p>
-            For privacy questions, requests, or concerns, visit our
-            <a href="contact/">contact page</a>.
-          </p>
-        </section>
+        <h2>1. Who this policy applies to</h2>
+        <p>This Privacy Policy applies to the Vessel mobile application (the “App”). “We”, “us”, and “our” mean the developer identified in the App Store or Google Play listing for Vessel.</p>
+        <h2>2. The current version of Vessel</h2>
+        <p>Vessel is an offline-first thought-recording app. It may be offered for a one-time purchase through your app store. The current version offers optional iCloud sync on iOS. Vessel does not offer separate Vessel accounts, subscriptions, or in-app purchases. The app store handles payment; Vessel does not collect your payment-card details. We do not operate a server that stores the contents you create in Vessel. Vessel does not display ads or sell personal information.</p>
+        <h2>3. Information stored on your device</h2>
+        <p>Your thoughts and the information used to organize them are stored locally on your device. This includes thought text, categories, links between thoughts, numerical representations used to find connections, searches, reminders, notification schedules, and app preferences.</p>
+        <p>Vessel uses an on-device EmbeddingGemma 2 model to suggest connections between thoughts. Thought text and the resulting numerical representations (embeddings) are processed and stored on your device. This feature does not send them to Google or the developer and does not require a network connection. The model does not learn from or train on your thoughts.</p>
+        <p>On supported iPhones, the <strong>Themes in focus</strong> feature analyzes thoughts that are neither archived nor in Trash with Apple’s on-device Foundation Models and the Horizon model. Vessel may keep theme names, descriptions, translations, supporting thought identifiers, and embeddings on the device to display the themes again. Vessel does not sync those results to iCloud or send the thoughts to a server for theme analysis.</p>
+        <p>Vessel does not transmit the contents of your thoughts, searches, categories, reminder text, or other writing to us or to Firebase Analytics.</p>
+        <h2>4. Features you choose to use</h2>
+        <ul>
+          <li>Dictation. When you choose dictation, the App requests microphone and speech-recognition access. Your device’s speech-recognition service may process audio and produce text under the policies of Apple, Google, or another service configured on your device. Vessel does not operate that service or keep a separate copy of your audio.</li>
+          <li>iCloud sync. If you turn on iCloud sync, Vessel sends your workspace name, thoughts, categories, and swipe shortcuts to your private iCloud database so they can sync between your Apple devices. Apple stores this data under your iCloud account. The developer does not have access to your private records.</li>
+          <li>Notifications. If you enable reminders or thought resurfacing, your device’s operating system stores the schedules and delivers the notifications locally.</li>
+          <li>Export, sharing, and clipboard. When you choose to export, share, or copy thoughts, the selected content is provided to the destination you choose, such as another app, a file provider, or the device clipboard. That destination’s privacy policy then applies.</li>
+        </ul>
+        <h2>5. Your choices and permissions</h2>
+        <p>You can decline or revoke microphone, speech-recognition, and notification permissions in your device settings. You can also delete thoughts from within Vessel. Deleted thoughts remain in the App’s Trash for 30 days and are permanently removed the next time Vessel performs its local cleanup after that period, unless you permanently delete them sooner.</p>
+        <h2>6. Retention and deletion</h2>
+        <p>Your local content remains on your device until you edit, delete, or uninstall the App. Uninstalling the App normally removes its local data, although device backups, exports, and data held by other apps or services may remain subject to their own settings and policies.</p>
+        <p>Vessel replaces cached theme results when it finishes a new analysis. It clears the cache when an active thought is archived or moved to Trash, or when a thought is permanently deleted. Permanent deletion also removes that thought’s theme embedding on the device.</p>
+        <p>Uninstalling Vessel or turning off sync on a device does not delete data already in your iCloud account. With sync enabled, edits and deletions are sent to iCloud and applied to your other synced devices when available. After permanent deletion syncs, Vessel keeps a deletion marker without the thought text to prevent the thought from returning from an offline device. We do not keep a separate server-side copy of your content.</p>
+        <p>To remove the cloud copy, open <strong>Profile → iCloud sync → Delete Vessel data from iCloud</strong> in Vessel. Type <strong>Vessel</strong>, then tap <strong>Delete from iCloud</strong>. This removes the private iCloud library and turns off sync on the device you used. Your local library stays on your device. Turning sync back on can upload it again. Vessel keeps a small reset marker in iCloud to prevent old sync sessions from automatically reconnecting to a new cloud library.</p>
+        <p>The current version of Vessel does not collect usage analytics. If you opted in on an earlier version, Google’s Firebase Analytics may still hold the app-instance identifier, app and device information, and feature usage collected to improve Vessel. Google may retain previously collected user-level and event-level data for up to 14 months, depending on our Analytics retention settings and <a href="https://policies.google.com/privacy">Google’s Privacy Policy</a>. To request deletion of analytics data associated with an app-instance identifier, contact us using the details below.</p>
+        <h2>7. Security</h2>
+        <p>Vessel keeps its primary content in the local app database on your device. The security of that data also depends on your device, operating-system security, backups, and the destinations you choose when exporting or sharing.</p>
+        <h2>8. Changes to this policy</h2>
+        <p>If our data practices change, including if we introduce accounts or new payment processing within the App, we will update this policy and its “Last updated” date before or when the relevant App version is released.</p>
+        <h2>9. Contact</h2>
+        <p>For privacy questions, requests, or concerns, use the developer contact details shown on Vessel’s App Store or Google Play listing.</p>
+        <p><a href="contact/?lang=en" data-localized-link>Contact Vessel</a></p>
+        <p><a href="previous-policy.html?lang=en" data-localized-link>Privacy policy for earlier versions</a></p>
       </article>
 
-      <article class="policy" data-policy-language="ko" hidden>
+      <article class="policy" data-language-section="ko" lang="ko" hidden>
         <header class="policy-intro">
-          <p class="eyebrow">VESSEL LEGAL</p>
-          <h1>개인정보 처리방침</h1>
-          <p class="updated">최종 업데이트: 2026년 7월 18일</p>
+          <h1>Vessel 개인정보 처리방침</h1>
+          <p class="updated">최종 업데이트: 2026년 11월 26일</p>
+          <p class="policy-version">Vessel 1.2.0 이상</p>
         </header>
+        <h2>1. 이 방침의 적용 대상</h2>
+        <p>이 개인정보 처리방침은 Vessel 모바일 애플리케이션(이하 “앱”)에 적용됩니다. “당사”, “당사를” 및 “우리”는 Vessel의 App Store 또는 Google Play 등록정보에 표시된 개발자를 의미합니다.</p>
+        <h2>2. 현재 버전의 Vessel</h2>
+        <p>Vessel은 오프라인 우선 생각 기록 앱입니다. 앱 스토어를 통해 일회성 유료 구매 방식으로 제공될 수 있습니다. 현재 버전에서 iOS의 iCloud 동기화는 선택 사항입니다. 별도의 Vessel 계정, 구독 및 인앱 구매는 제공하지 않습니다. 결제는 앱 스토어가 처리하며, Vessel은 결제 카드 정보를 수집하지 않습니다. 당사는 Vessel에서 작성한 내용을 저장하는 서버를 운영하지 않습니다. Vessel은 광고를 표시하거나 개인정보를 판매하지 않습니다.</p>
+        <h2>3. 기기에 저장되는 정보</h2>
+        <p>생각과 이를 정리하기 위한 정보는 사용자의 기기에 로컬로 저장됩니다. 여기에는 생각 내용, 카테고리, 생각 간 연결, 연결을 찾기 위한 수치 표현, 검색, 알림, 알림 일정 및 앱 환경설정이 포함됩니다.</p>
+        <p>Vessel은 기기 내 EmbeddingGemma 2 모델을 사용하여 생각 간 연결을 제안합니다. 생각 내용과 그 결과인 수치 표현(임베딩)은 기기 안에서 처리되고 저장됩니다. 이 기능은 해당 정보를 Google이나 개발자에게 전송하지 않으며 네트워크 연결이 필요하지 않습니다. 모델은 사용자의 생각으로부터 학습하지 않으며, 해당 생각은 모델 훈련에도 사용되지 않습니다.</p>
+        <p>지원되는 iPhone에서는 Apple의 기기 내 Foundation Models와 Horizon 모델로 보관하거나 휴지통으로 옮기지 않은 생각을 분석해 ‘눈에 띄는 주제들’을 찾습니다. 주제를 다시 표시하기 위해 주제 이름, 설명, 번역, 근거가 된 생각의 식별자 및 임베딩을 기기에 캐시할 수 있습니다. Vessel은 이러한 결과를 iCloud에 동기화하거나 주제 분석을 위해 생각을 서버로 전송하지 않습니다.</p>
+        <p>Vessel은 생각 내용, 검색어, 카테고리, 알림 문구 또는 그 밖의 작성 내용을 당사나 Firebase Analytics로 전송하지 않습니다.</p>
+        <h2>4. 사용자가 선택한 기능</h2>
+        <ul>
+          <li>받아쓰기. 받아쓰기를 선택하면 앱은 마이크와 음성 인식 권한을 요청합니다. 기기에 설정된 Apple, Google 또는 다른 음성 인식 서비스는 자체 정책에 따라 음성을 처리하고 텍스트를 생성할 수 있습니다. Vessel은 해당 서비스를 운영하지 않으며 음성의 별도 사본을 보관하지 않습니다.</li>
+          <li>iCloud 동기화. iCloud 동기화를 켜면 Apple 기기 간 동기화를 위해 워크스페이스 이름, 생각, 카테고리, 스와이프 바로가기를 사용자의 비공개 iCloud 데이터베이스에 전송합니다. Apple은 이 데이터를 사용자의 iCloud 계정에 저장하며, 개발자는 비공개 기록에 접근할 수 없습니다.</li>
+          <li>알림. 알림 또는 생각 다시 보기를 활성화하면 기기의 운영체제가 알림 일정을 기기에 저장하고 알림을 전달합니다.</li>
+          <li>내보내기, 공유 및 클립보드. 생각을 내보내거나 공유하거나 복사하기로 선택하면 선택한 내용이 다른 앱, 파일 제공자 또는 기기 클립보드 등 사용자가 선택한 대상에 제공됩니다. 이후에는 해당 대상의 개인정보 처리방침이 적용됩니다.</li>
+        </ul>
+        <h2>5. 사용자의 선택 및 권한</h2>
+        <p>기기 설정에서 마이크, 음성 인식 및 알림 권한을 거부하거나 철회할 수 있습니다. Vessel 안에서 생각을 삭제할 수 있습니다. 삭제한 생각은 더 일찍 영구 삭제하지 않는 한 30일 동안 앱의 휴지통에 남아 있으며, 그 기간이 지난 뒤 Vessel이 다음 로컬 정리를 수행할 때 로컬 데이터베이스에서 영구 삭제됩니다.</p>
+        <h2>6. 보관 및 삭제</h2>
+        <p>로컬 콘텐츠는 수정, 삭제 또는 앱 삭제 전까지 기기에 남아 있습니다. 앱을 삭제하면 일반적으로 로컬 데이터도 삭제되지만, 기기 백업, 내보낸 파일 및 다른 앱이나 서비스가 보관하는 데이터는 각각의 설정과 정책에 따라 남아 있을 수 있습니다.</p>
+        <p>새로운 주제 분석이 끝나면 기존 캐시를 새 결과로 교체합니다. 보관되지 않고 휴지통에도 없는 생각을 보관하거나 휴지통으로 옮기면 주제 캐시가 삭제됩니다. 생각을 영구 삭제하면 주제 캐시와 해당 생각의 주제 분석용 임베딩도 기기에서 삭제됩니다.</p>
+        <p>앱을 삭제하거나 기기에서 동기화를 끄더라도 이미 iCloud 계정에 저장된 데이터는 삭제되지 않습니다. 동기화를 켜면 수정 및 삭제 내역이 iCloud에 전송되고, 연결이 가능할 때 다른 동기화 기기에도 반영됩니다. 영구 삭제가 동기화된 뒤에는 오프라인 기기에서 생각이 다시 나타나는 일을 막기 위해 생각 본문 없이 삭제 표시만 남깁니다. 당사는 콘텐츠의 별도 서버 사본을 보관하지 않습니다.</p>
+        <p>클라우드 사본을 삭제하려면 Vessel에서 <strong>프로필 → iCloud 동기화 → iCloud에서 Vessel 데이터 삭제</strong>를 선택하세요. <strong>Vessel</strong>을 입력한 뒤 <strong>iCloud에서 삭제</strong>를 누르세요. 비공개 iCloud 보관함이 삭제되고 요청한 기기에서 동기화가 꺼집니다. 기기에 저장된 보관함은 그대로 남으며, 동기화를 다시 켜면 다시 업로드될 수 있습니다. 이전 동기화 세션이 새 클라우드 보관함에 자동으로 연결되는 것을 막기 위해 iCloud에 초기화 표시가 남습니다.</p>
+        <p>현재 버전의 Vessel은 사용 분석 데이터를 수집하지 않습니다. 이전 버전에서 사용 분석을 허용한 경우 Vessel 개선을 위해 수집한 앱 인스턴스 식별자, 앱 및 기기 정보, 일부 기능의 사용 내역이 Google의 Firebase Analytics에 남아 있을 수 있습니다. 당사의 Analytics 보관 설정 및 <a href="https://policies.google.com/privacy">Google 개인정보 처리방침</a>에 따라 이전에 수집된 사용자 수준 및 이벤트 수준 데이터가 최대 14개월 동안 보관될 수 있습니다. 앱 인스턴스 식별자와 연결된 분석 데이터의 삭제를 요청하려면 아래 연락처로 문의해 주세요.</p>
+        <h2>7. 보안</h2>
+        <p>Vessel은 주요 콘텐츠를 사용자의 기기에 있는 로컬 앱 데이터베이스에 보관합니다. 해당 데이터의 보안은 기기, 운영체제 보안, 백업 및 내보내기나 공유 시 사용자가 선택한 대상의 보안에도 영향을 받습니다.</p>
+        <h2>8. 이 방침의 변경</h2>
+        <p>계정 또는 앱 내 새로운 결제 처리를 도입하는 등 데이터 처리 방식이 변경되면, 관련 앱 버전을 출시하기 전 또는 출시할 때 이 방침과 “최종 업데이트” 날짜를 갱신합니다.</p>
+        <h2>9. 문의</h2>
+        <p>개인정보와 관련된 질문, 요청 또는 우려 사항이 있으면 Vessel의 App Store 또는 Google Play 등록정보에 표시된 개발자 연락처를 이용해 주세요.</p>
+        <p><a href="contact/?lang=ko" data-localized-link>Vessel에 문의</a></p>
+        <p><a href="previous-policy.html?lang=ko" data-localized-link>이전 버전의 개인정보 처리방침</a></p>
+      </article>
 
-        <section>
-          <h2>1. 이 방침의 적용 대상</h2>
-          <p>
-            이 개인정보 처리방침은 Vessel 모바일 애플리케이션(이하 “앱”)에
-            적용됩니다. “당사”, “당사를” 및 “우리”는 Vessel의 App Store 또는
-            Google Play 등록정보에 표시된 개발자를 의미합니다.
-          </p>
-        </section>
+      <article class="policy" data-language-section="es" lang="es" hidden>
+        <header class="policy-intro">
+          <h1>Política de privacidad de Vessel</h1>
+          <p class="updated">Última actualización: 26 de noviembre de 2026</p>
+          <p class="policy-version">Vessel 1.2.0 y posteriores</p>
+        </header>
+        <h2>1. A qué se aplica esta política</h2>
+        <p>Esta política de privacidad se aplica a la aplicación móvil Vessel (la «App»). Cuando decimos «nosotros», nos referimos al desarrollador que figura en la ficha de Vessel en App Store o Google Play.</p>
+        <h2>2. La versión actual de Vessel</h2>
+        <p>Vessel es una app para registrar pensamientos diseñada para funcionar sin conexión. Puede ofrecerse mediante un pago único en tu tienda de aplicaciones. La versión actual ofrece sincronización opcional con iCloud en iOS. Vessel no ofrece cuentas propias, suscripciones ni compras dentro de la App. La tienda gestiona el pago y Vessel no recopila los datos de tu tarjeta. No operamos ningún servidor que almacene el contenido que creas en Vessel. Vessel no muestra publicidad ni vende información personal.</p>
+        <h2>3. Información que se guarda en tu dispositivo</h2>
+        <p>Tus pensamientos y la información que se usa para organizarlos se guardan localmente en tu dispositivo. Esto incluye el texto de los pensamientos, las categorías, los enlaces entre pensamientos, las representaciones numéricas que se usan para encontrar conexiones, las búsquedas, los recordatorios, la programación de notificaciones y las preferencias de la App.</p>
+        <p>Vessel usa el modelo EmbeddingGemma 2 en tu dispositivo para sugerir conexiones entre pensamientos. El texto y las representaciones numéricas resultantes (embeddings) se procesan y se guardan en tu dispositivo. Esta función no envía esos datos a Google ni al desarrollador y no necesita conexión a Internet. El modelo no aprende de tus pensamientos ni se entrena con ellos.</p>
+        <p>En los iPhone compatibles, la función «Temas que surgen» analiza en el dispositivo los pensamientos que no están archivados ni en la papelera, mediante los Foundation Models de Apple y el modelo Horizon. Vessel puede guardar nombres de temas, descripciones, traducciones, identificadores de pensamientos relacionados y embeddings para volver a mostrar los temas. Vessel no sincroniza estos resultados con iCloud ni envía tus pensamientos a un servidor para analizar los temas.</p>
+        <p>Vessel no nos transmite a nosotros ni a Firebase Analytics el contenido de tus pensamientos, tus búsquedas, tus categorías, el texto de tus recordatorios ni otros textos que escribas.</p>
+        <h2>4. Funciones que puedes elegir usar</h2>
+        <ul>
+          <li>Dictado. Si eliges usar el dictado, la App solicita acceso al micrófono y al reconocimiento de voz. El servicio de reconocimiento de voz de tu dispositivo puede procesar el audio y convertirlo en texto según las políticas de Apple, Google o otro servicio que tengas configurado. Vessel no opera ese servicio ni guarda una copia independiente de tu audio.</li>
+          <li>Sincronización con iCloud. Si activas la sincronización con iCloud, Vessel envía el nombre de tu espacio, tus pensamientos, las categorías y los gestos para guardar a tu base de datos privada de iCloud para sincronizarlos entre tus dispositivos Apple. Apple guarda estos datos en tu cuenta de iCloud. El desarrollador no tiene acceso a tus registros privados.</li>
+          <li>Notificaciones. Si activas los recordatorios o la opción de volver a tus pensamientos, el sistema operativo de tu dispositivo guarda la programación y envía las notificaciones de forma local.</li>
+          <li>Exportación, uso compartido y portapapeles. Si eliges exportar, compartir o copiar pensamientos, el contenido seleccionado se envía al destino que elijas, como otra app, un proveedor de archivos o el portapapeles del dispositivo. A partir de ese momento se aplica la política de privacidad del destino.</li>
+        </ul>
+        <h2>5. Tus opciones y permisos</h2>
+        <p>Puedes denegar o revocar los permisos de micrófono, reconocimiento de voz y notificaciones en los ajustes de tu dispositivo. También puedes eliminar pensamientos desde Vessel. Los pensamientos eliminados permanecen en la papelera de la App durante 30 días y se borran definitivamente la próxima vez que Vessel haga una limpieza local tras ese periodo, salvo que los elimines de forma permanente antes.</p>
+        <h2>6. Conservación y eliminación</h2>
+        <p>Tu contenido local permanece en tu dispositivo hasta que lo edites, lo elimines o desinstales la App. Desinstalar la App suele eliminar sus datos locales, aunque las copias de seguridad del dispositivo, las exportaciones y los datos que conserven otras apps o servicios pueden mantenerse según sus propios ajustes y políticas.</p>
+        <p>Vessel reemplaza los resultados de temas que guarda en caché al terminar un nuevo análisis. Borra esa caché cuando un pensamiento que no está archivado ni en la papelera se archiva o se mueve a la papelera, o cuando se elimina definitivamente cualquier pensamiento. La eliminación permanente también borra del dispositivo el embedding que se usaba para analizar los temas de ese pensamiento.</p>
+        <p>Desinstalar Vessel o desactivar la sincronización en un dispositivo no elimina los datos que ya están en tu cuenta de iCloud. Con la sincronización activa, los cambios y las eliminaciones se envían a iCloud y se aplican a tus otros dispositivos sincronizados cuando están disponibles. Una vez sincronizada una eliminación permanente, Vessel conserva una marca de eliminación sin el texto del pensamiento para evitar que vuelva a aparecer desde un dispositivo que estaba sin conexión. No conservamos otra copia de tu contenido en un servidor.</p>
+        <p>Para eliminar la copia en la nube, abre <strong>Perfil → Sincronización con iCloud → Eliminar los datos de Vessel de iCloud</strong> en Vessel. Escribe <strong>Vessel</strong> y toca <strong>Eliminar de iCloud</strong>. Esto elimina la biblioteca privada de iCloud y desactiva la sincronización en el dispositivo que usaste. La biblioteca local permanece en tu dispositivo. Si vuelves a activar la sincronización, puedes volver a subirla. Vessel conserva una pequeña marca de restablecimiento en iCloud para evitar que las sesiones de sincronización anteriores se vuelvan a conectar automáticamente a una nueva biblioteca en la nube.</p>
+        <p>La versión actual de Vessel no recopila analíticas de uso. Si diste tu consentimiento en una versión anterior, Firebase Analytics de Google puede seguir conservando el identificador de la instancia de la App, información de la App y del dispositivo, y datos sobre el uso de funciones recopilados para mejorar Vessel. Google puede conservar los datos de usuarios y eventos recopilados anteriormente durante un máximo de 14 meses, según nuestros ajustes de conservación de Analytics y la <a href="https://policies.google.com/privacy">Política de Privacidad de Google</a>. Para solicitar la eliminación de los datos de analíticas asociados a un identificador de instancia de la App, ponte en contacto con nosotros mediante los datos indicados abajo.</p>
+        <h2>7. Seguridad</h2>
+        <p>Vessel guarda el contenido principal en la base de datos local de la App, en tu dispositivo. La seguridad de esos datos también depende del dispositivo, de la seguridad del sistema operativo, de las copias de seguridad y de los destinos que elijas al exportar o compartir.</p>
+        <h2>8. Cambios en esta política</h2>
+        <p>Si cambian nuestras prácticas de tratamiento de datos, por ejemplo, si introducimos cuentas o nuevas formas de procesar pagos en la App, actualizaremos esta política y la fecha de «Última actualización» antes de publicar la versión correspondiente o al publicarla.</p>
+        <h2>9. Contacto</h2>
+        <p>Para consultas, solicitudes o inquietudes relacionadas con la privacidad, usa los datos de contacto del desarrollador que figuran en la ficha de Vessel en App Store o Google Play.</p>
+        <p><a href="contact/?lang=es" data-localized-link>Contactar con Vessel</a></p>
+        <p><a href="previous-policy.html?lang=es" data-localized-link>Política de privacidad de versiones anteriores</a></p>
+      </article>
 
-        <section>
-          <h2>2. 현재 버전의 Vessel</h2>
-          <p>
-            Vessel은 오프라인 우선 생각 기록 앱입니다. 현재 버전은 계정,
-            클라우드 동기화 또는 유료 기능을 제공하지 않습니다. 당사는
-            Vessel에서 작성한 내용을 저장하는 서버를 운영하지 않습니다.
-          </p>
-        </section>
+      <article class="policy" data-language-section="ja" lang="ja" hidden>
+        <header class="policy-intro">
+          <h1>Vessel プライバシーポリシー</h1>
+          <p class="updated">最終更新日：2026年11月26日</p>
+          <p class="policy-version">Vessel 1.2.0 以降</p>
+        </header>
+        <h2>1. このポリシーの適用範囲</h2>
+        <p>本プライバシーポリシーは、モバイルアプリ「Vessel」（以下「本アプリ」）に適用されます。「当方」とは、App StoreまたはGoogle PlayのVessel掲載ページに表示されている開発者を指します。</p>
+        <h2>2. 現行バージョンのVessel</h2>
+        <p>Vesselは、オフラインで使うことを前提とした思考メモアプリです。アプリストアで買い切りの有料アプリとして提供される場合があります。現行バージョンのiOS版では、iCloud同期を任意で利用できます。Vessel独自のアカウント、サブスクリプション、アプリ内課金はありません。決済はアプリストアが処理し、Vesselは決済に使用するカード情報を収集しません。当方はVesselで作成された内容を保存するサーバーを運営していません。Vesselは広告を表示せず、個人情報を販売しません。</p>
+        <h2>3. デバイスに保存される情報</h2>
+        <p>思考メモとその整理に用いる情報は、デバイス内に保存されます。これには、思考メモの本文、カテゴリ、思考メモ同士のリンク、関連を見つけるための数値表現、検索内容、リマインダー、通知スケジュール、アプリ設定が含まれます。</p>
+        <p>Vesselはデバイス上で動作するEmbeddingGemma 2モデルを使用し、関連する思考メモを提案します。思考メモの本文と生成された数値表現（埋め込み）は、デバイス内で処理・保存されます。この機能はデータをGoogleや開発者に送信せず、ネットワーク接続も必要としません。モデルが思考メモの内容を学習したり、その内容で訓練されたりすることはありません。</p>
+        <p>対応するiPhoneでは、「見えてきたテーマ」機能がAppleのオンデバイスFoundation ModelsとHorizonモデルを使い、アーカイブされておらずゴミ箱にも入っていない思考メモを分析します。テーマを再表示できるように、テーマ名、説明、翻訳、関連する思考メモの識別子、埋め込みをデバイス内に保存する場合があります。Vesselはこれらの結果をiCloudに同期せず、テーマの分析のために思考メモをサーバーへ送信することもありません。</p>
+        <p>Vesselは、思考メモ、検索内容、カテゴリ、リマインダーの本文、その他入力された文章を、当方やFirebase Analyticsに送信しません。</p>
+        <h2>4. 利用を選択できる機能</h2>
+        <ul>
+          <li>音声入力。音声入力を使うと、本アプリがマイクと音声認識へのアクセス許可を求めます。Apple、Google、その他デバイスで設定された音声認識サービスが、それぞれのポリシーに従って音声を処理し、テキストに変換する場合があります。Vesselは音声認識サービスを運営せず、音声のコピーを別途保存しません。</li>
+          <li>iCloud同期。iCloud同期を有効にすると、Appleデバイス間で同期するために、Vesselがワークスペース名、思考メモ、カテゴリ、スワイプショートカットを利用者専用のiCloudデータベースに送信します。Appleがこれらのデータを利用者のiCloudアカウントに保存します。開発者は利用者の非公開データにアクセスできません。</li>
+          <li>通知。リマインダーや過去の思考メモを振り返る通知を有効にすると、デバイスのOSが通知スケジュールをデバイス内に保存し、通知を配信します。</li>
+          <li>書き出し、共有、クリップボード。思考メモを書き出す、共有する、またはコピーする場合、選択した内容は、ほかのアプリ、ファイルプロバイダ、デバイスのクリップボードなど、利用者が指定した先に渡されます。その後は、指定先のプライバシーポリシーが適用されます。</li>
+        </ul>
+        <h2>5. 利用者の選択とアクセス許可</h2>
+        <p>デバイスの設定で、マイク、音声認識、通知の許可を拒否したり、取り消したりできます。思考メモはVessel内で削除できます。削除した思考メモは本アプリのゴミ箱に30日間残り、その期間が過ぎてからVesselが次にデバイス内の整理処理を行う際に完全に削除されます。それより前に手動で完全に削除することもできます。</p>
+        <h2>6. 保存期間と削除</h2>
+        <p>デバイス内のデータは、利用者が編集、削除、または本アプリをアンインストールするまでデバイスに残ります。本アプリをアンインストールすると通常はデバイス内のデータも削除されますが、デバイスのバックアップ、書き出したデータ、ほかのアプリやサービスに保存されたデータは、それぞれの設定やポリシーに従って残る場合があります。</p>
+        <p>Vesselは、新しいテーマ分析が完了するとキャッシュに保存された結果を置き換えます。アーカイブされておらずゴミ箱にも入っていない思考メモをアーカイブしたりゴミ箱に移したりした場合や、思考メモを完全に削除した場合に、キャッシュを消去します。思考メモを完全に削除すると、そのテーマ分析に用いる埋め込みもデバイスから削除されます。</p>
+        <p>Vesselをアンインストールしたり、デバイスで同期をオフにしたりしても、iCloudアカウントに保存済みのデータは削除されません。同期が有効な場合、編集や削除はiCloudに送信され、ほかの同期済みデバイスが利用可能になったときに反映されます。完全削除の同期後、オフラインだったデバイスから同じ思考メモが戻らないように、本文を含まない削除マーカーを保存します。当方は利用者が作成した内容のコピーを別途サーバーに保存しません。</p>
+        <p>クラウド上のコピーを削除するには、Vesselで <strong>プロフィール → iCloud同期 → iCloudからVesselのデータを削除</strong> を開きます。<strong>Vessel</strong> と入力し、<strong>iCloudから削除</strong> をタップします。これにより非公開のiCloudライブラリが削除され、操作したデバイスの同期がオフになります。デバイス内のライブラリはそのまま残ります。同期を再びオンにするとライブラリを再アップロードできます。Vesselは、以前の同期セッションが新しいクラウドライブラリに自動で再接続しないように、小さなリセットマーカーをiCloudに保存します。</p>
+        <p>現行バージョンのVesselは利用状況の分析データを収集しません。以前のバージョンで収集に同意した場合、Vesselの改善のために収集されたアプリインスタンスID、アプリやデバイスに関する情報、機能の利用状況が、GoogleのFirebase Analyticsに残っている場合があります。以前に収集されたユーザー単位およびイベント単位のデータは、当方のAnalyticsのデータ保持設定と<a href="https://policies.google.com/privacy">Googleのプライバシーポリシー</a>に従い、Googleが最長14か月保持する場合があります。特定のアプリインスタンスIDに関連する分析データの削除を希望する場合は、下記の窓口までお問い合わせください。</p>
+        <h2>7. セキュリティ</h2>
+        <p>Vesselは主なデータをデバイス上のアプリ内データベースに保存します。データの安全性は、デバイス、OSのセキュリティ、バックアップ、書き出し先や共有先にも依存します。</p>
+        <h2>8. 本ポリシーの変更</h2>
+        <p>本アプリでのアカウントや新たな決済処理の導入など、データの取り扱いが変わる場合は、該当バージョンの公開前または公開時に、本ポリシーとその最終更新日を更新します。</p>
+        <h2>9. お問い合わせ</h2>
+        <p>プライバシーに関するご質問、ご要望、ご懸念については、App StoreまたはGoogle PlayのVessel掲載ページに記載されている開発者の連絡先をご利用ください。</p>
+        <p><a href="contact/?lang=ja" data-localized-link>Vessel に問い合わせる</a></p>
+        <p><a href="previous-policy.html?lang=ja" data-localized-link>旧バージョンのプライバシーポリシー</a></p>
+      </article>
 
-        <section>
-          <h2>3. 기기에 저장되는 정보</h2>
-          <p>
-            생각과 이를 정리하기 위한 정보는 사용자의 기기에 로컬로
-            저장됩니다. 여기에는 생각 내용, 카테고리, 생각 간 연결, 검색,
-            알림, 알림 일정 및 앱 환경설정이 포함됩니다.
-          </p>
-          <p>
-            Vessel은 생각 내용, 검색어, 카테고리, 알림 문구 또는 그 밖의 작성
-            내용을 당사나 Firebase Analytics로 전송하지 않습니다.
-          </p>
-        </section>
+      <article class="policy" data-language-section="zh-Hans" lang="zh-Hans" hidden>
+        <header class="policy-intro">
+          <h1>Vessel 隐私政策</h1>
+          <p class="updated">最后更新：2026 年 11 月 26 日</p>
+          <p class="policy-version">Vessel 1.2.0 及更新版本</p>
+        </header>
+        <h2>1. 本政策的适用范围</h2>
+        <p>本隐私政策适用于 Vessel 移动应用（以下简称“本应用”）。“我们”指 Vessel 在 App Store 或 Google Play 的应用页面上列明的开发者。</p>
+        <h2>2. Vessel 的当前版本</h2>
+        <p>Vessel 是一款以离线使用为主的想法记录应用。你可能需要通过应用商店一次性购买。当前 iOS 版本提供可选的 iCloud 同步功能。Vessel 不提供独立的 Vessel 账户、订阅或应用内购买。付款由应用商店处理，Vessel 不收集你的支付卡信息。我们不运营存储你在 Vessel 中创建的内容的服务器。Vessel 不展示广告，也不出售个人信息。</p>
+        <h2>3. 存储在设备上的信息</h2>
+        <p>你的想法及用于整理想法的信息会存储在你的设备上。这包括想法正文、分类、想法之间的链接、用于查找关联的数值表示、搜索内容、提醒、通知计划和应用偏好设置。</p>
+        <p>Vessel 使用在设备上运行的 EmbeddingGemma 2 模型，推荐想法之间的关联。想法正文和产生的数值表示（嵌入向量）均在你的设备上处理和存储。此功能不会将这些数据发送给 Google 或开发者，也不需要网络连接。模型不会从你的想法中学习，也不会用你的想法进行训练。</p>
+        <p>在受支持的 iPhone 上，“浮现的主题”功能使用 Apple 的设备端 Foundation Models 和 Horizon 模型，分析未归档且不在回收站中的想法。为再次展示这些主题，Vessel 可能会在设备上保留主题名称、说明、译文、相关想法的标识符和嵌入向量。Vessel 不会将这些结果同步到 iCloud，也不会将想法发送到服务器进行主题分析。</p>
+        <p>Vessel 不会将你的想法、搜索内容、分类、提醒文字或其他文字传输给我们或 Firebase Analytics。</p>
+        <h2>4. 由你选择使用的功能</h2>
+        <ul>
+          <li>语音输入。选择语音输入时，本应用会请求麦克风和语音识别权限。设备上的语音识别服务可能会处理音频并生成文字，具体以 Apple、Google 或设备上配置的其他服务的政策为准。Vessel 不运营该服务，也不会另行保留你的音频副本。</li>
+          <li>iCloud 同步。如果开启 iCloud 同步，Vessel 会将工作区名称、想法、分类和记录手势发送至你的 iCloud 私有数据库，以便在 Apple 设备之间同步。Apple 会将这些数据存储在你的 iCloud 账户下。开发者无法访问你的私有记录。</li>
+          <li>通知。如果你启用提醒或重温旧想法的功能，设备的操作系统会在本机存储通知计划并发送通知。</li>
+          <li>导出、分享和剪贴板。如果你选择导出、分享或复制想法，所选内容会提供给你指定的目标，例如其他应用、文件服务或设备的剪贴板。此后适用接收方的隐私政策。</li>
+        </ul>
+        <h2>5. 你的选择和权限</h2>
+        <p>你可以在设备设置中拒绝或撤销麦克风、语音识别和通知权限。你也可以在 Vessel 中删除想法。删除的想法会在应用的回收站中保留 30 天，之后在 Vessel 下次执行本机清理时永久移除。你也可以提前永久删除。</p>
+        <h2>6. 保留和删除</h2>
+        <p>本机内容会保留在设备上，直到你编辑、删除内容或卸载本应用。卸载本应用通常会移除本机数据，但设备备份、已导出的内容以及其他应用或服务保留的数据，可能会按照各自的设置和政策继续保留。</p>
+        <p>Vessel 在完成新的主题分析后会替换已缓存的主题结果。将未归档且不在回收站中的想法归档或移至回收站，或者永久删除任何想法时，Vessel 会清除缓存。永久删除也会从设备上移除该想法用于主题分析的嵌入向量。</p>
+        <p>卸载 Vessel 或关闭某台设备上的同步，不会删除 iCloud 账户中已有的数据。开启同步后，编辑和删除会发送到 iCloud，并在其他已同步的设备可用时同步这些更改。永久删除同步后，Vessel 会保留一条不含想法正文的删除标记，防止离线设备重新上传该想法。我们不会在服务器上另行保留你的内容副本。</p>
+        <p>要移除云端副本，请在 Vessel 中打开 <strong>个人资料 → iCloud 同步 → 从 iCloud 删除 Vessel 数据</strong>。输入 <strong>Vessel</strong>，然后点按 <strong>从 iCloud 删除</strong>。此操作会移除你的 iCloud 私有想法库，并关闭当前设备上的同步。本机想法库仍保留在设备上。重新开启同步后，可以再次上传。Vessel 会在 iCloud 中保留一条简短的重置标记，防止旧的同步会话自动重新连接到新的云端想法库。</p>
+        <p>当前版本的 Vessel 不收集使用情况分析数据。如果你在较早的版本中同意收集，Google 的 Firebase Analytics 仍可能保留为改进 Vessel 而收集的应用实例标识符、应用与设备信息以及功能使用数据。根据我们的 Analytics 数据保留设置和 <a href="https://policies.google.com/privacy">Google 隐私政策</a>，Google 可能会将此前收集的用户级和事件级数据保留最多 14 个月。如需请求删除与某个应用实例标识符相关的分析数据，请通过下文所列方式联系我们。</p>
+        <h2>7. 安全</h2>
+        <p>Vessel 将主要内容保存到设备上的本地应用数据库。数据的安全性也取决于你的设备、操作系统安全性、备份，以及你选择的导出或共享目标。</p>
+        <h2>8. 本政策的变更</h2>
+        <p>如果我们的数据处理做法发生变化，包括本应用未来引入账户或新的付款处理方式，我们会在相关应用版本发布前或发布时更新本政策及“最后更新”日期。</p>
+        <h2>9. 联系方式</h2>
+        <p>如有隐私相关的问题、请求或疑虑，请使用 Vessel 在 App Store 或 Google Play 的应用页面上提供的开发者联系方式。</p>
+        <p><a href="contact/?lang=zh-Hans" data-localized-link>联系 Vessel</a></p>
+        <p><a href="previous-policy.html?lang=zh-Hans" data-localized-link>较早版本的隐私政策</a></p>
+      </article>
 
-        <section>
-          <h2>4. 사용자가 선택한 기능</h2>
-          <ul>
-            <li>
-              <strong>받아쓰기.</strong> 받아쓰기를 선택하면 앱은 마이크와
-              음성 인식 권한을 요청합니다. 기기에 설정된 Apple, Google 또는
-              다른 음성 인식 서비스는 자체 정책에 따라 음성을 처리하고 텍스트를
-              생성할 수 있습니다. Vessel은 해당 서비스를 운영하지 않으며
-              음성의 별도 사본을 보관하지 않습니다.
-            </li>
-            <li>
-              <strong>알림.</strong> 알림 또는 생각 다시 보기를 활성화하면
-              알림 일정은 기기의 운영체제에 로컬로 저장되고 전달됩니다.
-            </li>
-            <li>
-              <strong>내보내기, 공유 및 클립보드.</strong> 생각을 내보내거나
-              공유하거나 복사하기로 선택하면 선택한 내용이 다른 앱, 파일 제공자
-              또는 기기 클립보드 등 사용자가 선택한 대상에 제공됩니다. 이후에는
-              해당 대상의 개인정보 처리방침이 적용됩니다.
-            </li>
-          </ul>
-        </section>
-
-        <section>
-          <h2>5. 사용 분석</h2>
-          <p>
-            사용 분석은 선택 사항입니다. Vessel은 앱 내 안내에서
-            <strong>분석 허용</strong>을 명시적으로 선택하거나 설정에서
-            <strong>사용 분석</strong>을 켠 경우에만 사용 분석을 수집합니다.
-            분석 수집은 기본적으로 비활성화되어 있습니다. <strong>나중에</strong>를
-            선택하면 분석은 비활성화된 상태로 유지되며, Vessel을 더 사용한 후
-            다시 안내할 수 있습니다.
-          </p>
-          <p>
-            분석을 허용한 후 Vessel은 기능 사용을 이해하고 앱을 개선하기 위해
-            Google의 서비스인 Firebase Analytics를 사용합니다. Firebase
-            Analytics는 앱 인스턴스 식별자와 앱 버전, 운영체제, 기기, 로케일 및
-            앱 상호작용에 관한 정보를 포함한 기본적인 앱 사용 및 기술 정보를
-            수집할 수 있습니다.
-          </p>
-          <p>
-            동의 후 앱은 기능을 열거나 사용했는지, 생각을 기록한 방법, 화면을 연
-            경로, 화면에 표시된 생각 또는 연결의 집계 수와 같은 제한적인 맞춤
-            사용 이벤트도 전송합니다. 이 이벤트에는 생각 내용, 검색어, 카테고리
-            이름, 알림 문구, 내보낸 텍스트 또는 음성 녹음이 포함되지 않도록
-            설계되어 있습니다. 분석이 비활성화된 경우 Vessel은 이러한 맞춤 분석
-            이벤트를 전송하지 않으며 Firebase Analytics 수집도 비활성화됩니다.
-          </p>
-          <p>
-            당사는 분석을 Vessel을 이해하고 개선하는 용도로만 사용합니다.
-            Vessel은 광고를 표시하지 않고, 개인정보를 판매하지 않으며, 분석
-            이벤트를 광고 목적으로 의도적으로 사용하지 않습니다. Google은 자체
-            약관 및 <a href="https://policies.google.com/privacy" rel="noreferrer">개인정보 처리방침</a>에
-            따라 Firebase Analytics 데이터를 처리합니다.
-          </p>
-          <p>
-            분석 식별자는 익명이 아니라 가명 처리된 식별자입니다. 앱 인스턴스
-            식별자는 Vessel의 한 설치를 다른 설치와 구별할 수 있지만, 당사는
-            이를 계정, 이름, 이메일 주소 또는 생각 내용과 연결하지 않습니다.
-          </p>
-        </section>
-
-        <section>
-          <h2>6. 사용자의 선택 및 권한</h2>
-          <p>
-            기기 설정에서 마이크, 음성 인식 및 알림 권한을 거부하거나 철회할 수
-            있습니다. Vessel 안에서 생각을 삭제할 수 있습니다. 삭제한 생각은 더
-            일찍 영구 삭제하지 않는 한 30일 동안 앱의 휴지통에 남아 있으며, 그
-            기간이 지난 뒤 Vessel이 다음 로컬 정리를 수행할 때 로컬 데이터베이스에서
-            영구 삭제됩니다.
-          </p>
-          <p>
-            앱 내 안내에서 사용 분석 허용 여부를 선택할 수 있습니다. 언제든
-            <strong>설정 → 분석 → 사용 분석</strong>에서 선택을 변경할 수도
-            있습니다. 이 설정을 끄면 이후의 분석 수집은 중단되지만, 끄기 전에
-            수집된 분석 데이터가 자동으로 삭제되지는 않습니다. 분석 데이터와
-            관련된 개인정보 요청이 있는 경우 Vessel의 App Store 또는 Google Play
-            등록정보에 표시된 개발자 연락처로 문의해 주세요.
-          </p>
-        </section>
-
-        <section>
-          <h2>7. 보관 및 삭제</h2>
-          <p>
-            로컬 콘텐츠는 수정, 삭제 또는 앱 삭제 전까지 기기에 남아 있습니다.
-            앱을 삭제하면 일반적으로 로컬 데이터도 삭제되지만, 기기 백업,
-            내보낸 파일 및 다른 앱이나 서비스가 보관하는 데이터는 각각의 설정과
-            정책에 따라 남아 있을 수 있습니다.
-          </p>
-          <p>
-            당사는 로컬 콘텐츠의 별도 서버 측 사본을 보관하지 않습니다. Firebase
-            Analytics 데이터는 당사의 Analytics 속성 보존 설정 및 Google 정책에
-            따라 Google이 보관합니다. 사용자 수준 및 이벤트 수준의 Analytics
-            데이터는 최대 14개월 동안 보관될 수 있습니다. 적용되는 경우 앱
-            인스턴스 식별자와 연결된 Analytics 데이터의 삭제 요청을 검토할 수
-            있습니다.
-          </p>
-        </section>
-
-        <section>
-          <h2>8. 보안</h2>
-          <p>
-            Vessel은 주요 콘텐츠를 사용자의 기기에 있는 로컬 앱 데이터베이스에
-            보관합니다. 해당 데이터의 보안은 기기, 운영체제 보안, 백업 및
-            내보내기나 공유 시 사용자가 선택한 대상의 보안에도 영향을 받습니다.
-          </p>
-        </section>
-
-        <section>
-          <h2>9. 이 방침의 변경</h2>
-          <p>
-            선택적 클라우드 동기화, 계정 또는 결제를 도입하는 등 데이터 처리
-            방식이 변경되면, 관련 앱 버전을 출시하기 전 또는 출시할 때 이 방침과
-            “최종 업데이트” 날짜를 갱신합니다.
-          </p>
-        </section>
-
-        <section>
-          <h2>10. 문의</h2>
-          <p>
-            개인정보와 관련된 질문, 요청 또는 우려 사항이 있으면
-            <a href="contact/">문의 페이지</a>를 이용해 주세요.
-          </p>
-        </section>
+      <article class="policy" data-language-section="zh-Hant" lang="zh-Hant" hidden>
+        <header class="policy-intro">
+          <h1>Vessel 隱私權政策</h1>
+          <p class="updated">最後更新：2026 年 11 月 26 日</p>
+          <p class="policy-version">Vessel 1.2.0 及更新版本</p>
+        </header>
+        <h2>1. 本政策的適用範圍</h2>
+        <p>本隱私權政策適用於 Vessel 行動 App（以下簡稱「本 App」）。「我們」指 App Store 或 Google Play 的 Vessel 頁面上列出的開發者。</p>
+        <h2>2. Vessel 的目前版本</h2>
+        <p>Vessel 是一款以離線使用為主的想法記錄 App。本 App 可能會透過 App 商店以一次性付費方式提供。目前的 iOS 版本提供選用的 iCloud 同步功能。Vessel 不提供獨立的 Vessel 帳號、訂閱或 App 內購買。付款由 App 商店處理，Vessel 不會收集你的付款卡資料。我們沒有營運用來儲存你在 Vessel 中建立的內容的伺服器。Vessel 不會顯示廣告，也不會販售個人資料。</p>
+        <h2>3. 儲存在裝置上的資訊</h2>
+        <p>你的想法以及用於整理想法的資訊會儲存在裝置上，包括想法內文、分類、想法之間的連結、用於查找關聯的數值表示、搜尋內容、提醒、通知排程和 App 偏好設定。</p>
+        <p>Vessel 使用在裝置上執行的 EmbeddingGemma 2 模型，建議想法之間的連結。想法內文及產生的數值表示（嵌入向量）都在裝置上處理和儲存。這項功能不會將這些資料傳送給 Google 或開發者，也不需要網路連線。模型不會從你的想法中學習，也不會使用你的想法來訓練。</p>
+        <p>在支援的 iPhone 上，「浮現的主題」功能使用 Apple 的裝置端 Foundation Models 和 Horizon 模型，分析尚未封存且不在垃圾桶中的想法。為了再次顯示這些主題，Vessel 可能會在裝置上保留主題名稱、說明、譯文、相關想法的識別碼和嵌入向量。Vessel 不會將這些結果同步到 iCloud，也不會把想法傳送到伺服器做主題分析。</p>
+        <p>Vessel 不會將你的想法、搜尋內容、分類、提醒文字或其他文字傳送給我們或 Firebase Analytics。</p>
+        <h2>4. 由你選擇使用的功能</h2>
+        <ul>
+          <li>聽寫。選擇使用聽寫時，本 App 會要求麥克風及語音辨識權限。裝置上的語音辨識服務可能會處理音訊並轉成文字，依 Apple、Google 或裝置上設定的其他服務的政策而定。Vessel 沒有營運該服務，也不會另外保留你的音訊副本。</li>
+          <li>iCloud 同步。如果你開啟 iCloud 同步，Vessel 會將工作區名稱、想法、分類和記錄手勢傳送到你的 iCloud 私人資料庫，以在 Apple 裝置之間同步。Apple 會將這些資料保存在你的 iCloud 帳號下。開發者無法存取你的私人記錄。</li>
+          <li>通知。如果你啟用提醒或重溫舊想法的功能，裝置的作業系統會在本機儲存通知排程並傳送通知。</li>
+          <li>匯出、分享和剪貼簿。如果你選擇匯出、分享或拷貝想法，選取的內容會交給你指定的目的地，例如其他 App、檔案服務或裝置的剪貼簿。此後適用該目的地的隱私權政策。</li>
+        </ul>
+        <h2>5. 你的選擇與權限</h2>
+        <p>你可以在裝置設定中拒絕或撤銷麥克風、語音辨識和通知權限。你也可以在 Vessel 內刪除想法。刪除的想法會在本 App 的垃圾桶裡保留 30 天，之後在 Vessel 下次執行本機清理時永久移除。你也可以提前永久刪除。</p>
+        <h2>6. 保留與刪除</h2>
+        <p>本機內容會留在裝置上，直到你編輯、刪除內容，或移除本 App。移除本 App 通常也會刪除它的本機資料，但裝置備份、已匯出的內容，以及由其他 App 或服務持有的資料，可能會依各自的設定和政策繼續保留。</p>
+        <p>Vessel 完成新的主題分析時，會替換快取中的主題分析結果。將尚未封存且不在垃圾桶中的想法封存或移至垃圾桶，或永久刪除任何想法時，Vessel 會清除快取。永久刪除也會從裝置上移除該則想法用於主題分析的嵌入向量。</p>
+        <p>移除 Vessel 或在裝置上關閉同步，都不會刪除 iCloud 帳號中已有的資料。開啟同步後，編輯和刪除會傳送到 iCloud，並在其他已同步的裝置可用時套用。永久刪除同步後，Vessel 會保留不含想法內文的刪除標記，避免離線裝置重新上傳該則想法。我們不會在伺服器上另外保存你所建立內容的副本。</p>
+        <p>若要移除雲端副本，請在 Vessel 中開啟 <strong>個人資料 → iCloud 同步 → 從 iCloud 刪除 Vessel 資料</strong>。輸入 <strong>Vessel</strong>，再點一下 <strong>從 iCloud 刪除</strong>。這會移除 iCloud 的私人資料庫，並關閉你正在使用的裝置上的同步。本機資料庫仍會留在裝置上。再次開啟同步就能重新上傳。Vessel 會在 iCloud 保留一個重置標記，避免舊的同步工作階段自動重新連線到新的雲端資料庫。</p>
+        <p>目前版本的 Vessel 不會收集使用情形分析資料。如果你曾在舊版同意收集，Google 的 Firebase Analytics 仍可能保留為改善 Vessel 而收集的 App 執行個體識別碼、App 和裝置資訊及功能使用資料。依我們的 Analytics 資料保留設定和 <a href="https://policies.google.com/privacy">Google 隱私權政策</a>，Google 可能會將先前收集的使用者層級和事件層級資料保留最長 14 個月。若要要求刪除與某個 App 執行個體識別碼相關的分析資料，請透過下方所列方式與我們聯絡。</p>
+        <h2>7. 安全性</h2>
+        <p>Vessel 將主要內容儲存在裝置上的本機 App 資料庫。這些資料的安全性也取決於你的裝置、作業系統的安全性、備份，以及你匯出或分享時選擇的目的地。</p>
+        <h2>8. 本政策的變更</h2>
+        <p>若我們的資料處理方式改變，包括在本 App 推出帳號或新的付款處理方式，我們會在相關版本發布前或發布時更新本政策和「最後更新」日期。</p>
+        <h2>9. 聯絡方式</h2>
+        <p>若有隱私權相關問題、請求或疑慮，請使用 Vessel 在 App Store 或 Google Play 頁面上列出的開發者聯絡方式。</p>
+        <p><a href="contact/?lang=zh-Hant" data-localized-link>聯絡 Vessel</a></p>
+        <p><a href="previous-policy.html?lang=zh-Hant" data-localized-link>舊版本的隱私權政策</a></p>
       </article>
     </main>
-
-    <footer class="site-footer">
-      <p>
-        Vessel ·
-        <span
-          data-language-label
-          data-label-en="Privacy Policy"
-          data-label-ko="개인정보 처리방침"
-        >Privacy Policy</span>
-      </p>
-    </footer>
+    <footer class="site-footer"><p>Vessel</p></footer>
   </body>
 </html>

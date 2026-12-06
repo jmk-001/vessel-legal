@@ -1,44 +1,49 @@
-const languageSections = document.querySelectorAll(
-  "[data-policy-language], [data-contact-language]",
-);
-const languageButtons = document.querySelectorAll("[data-language]");
-const languageLabels = document.querySelectorAll("[data-language-label]");
-const page = document.body.dataset.page;
+const picker = document.querySelector('#language');
+const sections = [...document.querySelectorAll('[data-language-section]')];
+const labels = document.querySelectorAll('[data-language-label]');
+const links = document.querySelectorAll('[data-localized-link]');
+const available = new Set(sections.map((section) => section.dataset.languageSection));
 
-function systemLanguage() {
-  const languages = navigator.languages?.length ? navigator.languages : [navigator.language];
-  return languages.some((language) => language?.toLowerCase().startsWith("ko"))
-    ? "ko"
-    : "en";
+function matchLanguage(tag) {
+  const parts = (tag ?? '').toLowerCase().split('-');
+  const [language] = parts;
+  if (language === 'zh') {
+    return parts.includes('hant') || parts.some((part) => ['hk', 'mo', 'tw'].includes(part))
+      ? 'zh-Hant'
+      : 'zh-Hans';
+  }
+  return language;
 }
 
 function setLanguage(language) {
   document.documentElement.lang = language;
-  document.title =
-    language === "ko"
-      ? page === "contact"
-        ? "Vessel 문의"
-        : "Vessel 개인정보 처리방침"
-      : page === "contact"
-        ? "Vessel Support"
-        : "Vessel Privacy Policy";
-
-  languageSections.forEach((section) => {
-    const sectionLanguage = section.dataset.policyLanguage ?? section.dataset.contactLanguage;
-    section.hidden = sectionLanguage !== language;
-  });
-
-  languageButtons.forEach((button) => {
-    button.setAttribute("aria-pressed", String(button.dataset.language === language));
-  });
-
-  languageLabels.forEach((label) => {
-    label.textContent = language === "ko" ? label.dataset.labelKo : label.dataset.labelEn;
-  });
+  picker.value = language;
+  for (const section of sections) {
+    section.hidden = section.dataset.languageSection !== language;
+    if (!section.hidden) document.title = section.querySelector('h1').textContent;
+  }
+  for (const label of labels) {
+    const copy = label.getAttribute(`data-label-${language.toLowerCase()}`);
+    if (!copy) continue;
+    if (label === picker) {
+      label.setAttribute('aria-label', copy);
+    } else {
+      label.textContent = copy;
+    }
+  }
+  for (const link of links) {
+    const url = new URL(link.href);
+    url.searchParams.set('lang', language);
+    link.href = url.href;
+  }
 }
 
-languageButtons.forEach((button) => {
-  button.addEventListener("click", () => setLanguage(button.dataset.language));
-});
+const pageUrl = new URL(window.location.href);
+const preferred = [pageUrl.searchParams.get('lang'), ...(navigator.languages ?? []), navigator.language];
+setLanguage(preferred.map(matchLanguage).find((language) => available.has(language)) ?? 'en');
 
-setLanguage(systemLanguage());
+picker.addEventListener('change', () => {
+  setLanguage(picker.value);
+  pageUrl.searchParams.set('lang', picker.value);
+  window.history.replaceState(null, '', pageUrl);
+});

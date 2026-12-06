@@ -22,7 +22,10 @@ Then open `http://localhost:8080`.
 
 ## Updating the policy
 
-Keep the English and Korean policy text in `docs/index.html` aligned with the
-bundled policy in the Vessel app repository. Commit and push changes to `main`;
+Keep the six policies in `docs/index.html` aligned with the bundled policies in
+Vessel's `assets/legal` directory. Use `?lang=en`, `?lang=ko`, `?lang=es`,
+`?lang=ja`, `?lang=zh-Hans`, or `?lang=zh-Hant` to link to a language. The
+previous policy remains available at `previous-policy.html` for earlier versions.
+Commit and push changes to `main`;
 the workflow publishes the update after GitHub Pages has been enabled once in
 the repository settings.

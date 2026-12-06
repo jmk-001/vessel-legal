@@ -41,7 +41,7 @@ body {
   text-rendering: optimizeLegibility;
 }
 
-button,
+select,
 a {
   -webkit-tap-highlight-color: transparent;
 }
@@ -119,33 +119,20 @@ a {
   color: var(--text);
 }
 
-.language-picker {
-  display: inline-flex;
-  padding: 3px;
+.language-picker select {
+  min-height: 40px;
+  padding: 0 10px;
   border: 1px solid var(--line);
   border-radius: 10px;
   background: var(--surface);
-}
-
-.language-picker button {
-  min-height: 32px;
-  padding: 0 10px;
-  border: 0;
-  border-radius: 7px;
-  background: transparent;
-  color: var(--muted-text);
+  color: var(--text);
   cursor: pointer;
   font: inherit;
-  font-size: 0.78rem;
+  font-size: 1rem;
   font-weight: 700;
 }
 
-.language-picker button[aria-pressed="true"] {
-  background: var(--selection-surface);
-  color: var(--text);
-}
-
-.language-picker button:focus-visible,
+.language-picker select:focus-visible,
 a:focus-visible {
   outline: 3px solid var(--text);
   outline-offset: 3px;
@@ -317,10 +304,6 @@ a {
   .site-navigation a {
     flex: 1;
     text-align: center;
-  }
-
-  .language-picker button {
-    padding: 0 8px;
   }
 
   .policy-shell {

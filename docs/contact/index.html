@@ -9,139 +9,133 @@
     <meta name="description" content="Contact and support information for Vessel." />
     <title>Vessel Support</title>
     <link rel="icon" href="../assets/vessel-app-icon.png" type="image/png" sizes="1024x1024" />
-    <link rel="shortcut icon" href="../assets/vessel-app-icon.png" type="image/png" />
     <link rel="apple-touch-icon" href="../assets/vessel-app-icon.png" />
-    <link rel="stylesheet" href="../styles.css" />
-    <script src="../app.js" defer></script>
+    <link rel="stylesheet" href="../styles.css?v=1.2" />
+    <script src="../app.js?v=1.2" defer></script>
   </head>
-  <body data-page="contact">
+  <body>
     <header class="site-header">
       <div class="header-content">
-        <a class="brand" href="../" aria-label="Vessel support">
-          <img
-            class="app-icon"
-            src="../assets/vessel-app-icon.png"
-            width="48"
-            height="48"
-            alt="Vessel app icon"
-          />
+        <a class="brand" href="../" data-localized-link>
+          <img class="app-icon" src="../assets/vessel-app-icon.png" width="48" height="48" alt="" />
           <span>
             <strong>Vessel</strong>
-            <span class="brand-detail" data-language-label data-label-en="Support" data-label-ko="지원"
-              >Support</span>
+            <span class="brand-detail" data-language-label data-label-en="Support" data-label-ko="지원" data-label-es="Soporte" data-label-ja="サポート" data-label-zh-hans="支持" data-label-zh-hant="支援">Support</span>
           </span>
         </a>
-        <nav class="site-navigation" aria-label="Legal pages">
-          <a href="../" data-language-label data-label-en="Privacy" data-label-ko="개인정보"
-            >Privacy</a>
-          <a
-            href="./"
-            aria-current="page"
-            data-language-label
-            data-label-en="Contact"
-            data-label-ko="문의"
-          >Contact</a>
+        <nav class="site-navigation">
+          <a href="../" data-localized-link data-language-label data-label-en="Privacy" data-label-ko="개인정보" data-label-es="Privacidad" data-label-ja="プライバシー" data-label-zh-hans="隐私" data-label-zh-hant="隱私權">Privacy</a>
+          <a href="./" aria-current="page" data-localized-link data-language-label data-label-en="Contact" data-label-ko="문의" data-label-es="Contacto" data-label-ja="お問い合わせ" data-label-zh-hans="联系方式" data-label-zh-hant="聯絡方式">Contact</a>
         </nav>
-        <div class="language-picker" aria-label="Language">
-          <button type="button" data-language="en" aria-pressed="true">English</button>
-          <button type="button" data-language="ko" aria-pressed="false">한국어</button>
+        <div class="language-picker">
+          <select id="language" aria-label="Language" data-language-label data-label-en="Language" data-label-ko="언어" data-label-es="Idioma" data-label-ja="言語" data-label-zh-hans="语言" data-label-zh-hant="語言">
+            <option value="en" lang="en">English</option>
+            <option value="ko" lang="ko">한국어</option>
+            <option value="es" lang="es">Español</option>
+            <option value="ja" lang="ja">日本語</option>
+            <option value="zh-Hans" lang="zh-Hans">简体中文</option>
+            <option value="zh-Hant" lang="zh-Hant">繁體中文</option>
+          </select>
         </div>
       </div>
     </header>
-
-    <main class="policy-shell">
-      <article class="policy contact-page" data-contact-language="en">
+    <main id="policy" class="policy-shell">
+      <article class="policy contact-page" data-language-section="en" lang="en">
         <header class="policy-intro">
-          <p class="eyebrow">VESSEL SUPPORT</p>
           <h1>Contact</h1>
-          <p class="contact-intro">
-            For help with Vessel, privacy questions, or feedback, please get in touch.
-          </p>
+          <p class="contact-intro">For help with Vessel, privacy questions, or feedback, please get in touch.</p>
         </header>
-
-        <section>
-          <h2>Support</h2>
-          <dl class="contact-details">
-            <div>
-              <dt>Developer</dt>
-              <dd>Junmin Kim</dd>
-            </div>
-            <div>
-              <dt>Email</dt>
-              <dd><a href="mailto:junmin.kim.01@gmail.com">junmin.kim.01@gmail.com</a></dd>
-            </div>
-            <div>
-              <dt>Phone</dt>
-              <dd><a href="tel:+821057812585">+82 10 5781 2585</a></dd>
-            </div>
-          </dl>
-        </section>
-
-        <section>
-          <h2>Privacy requests</h2>
-          <p>
-            For a question or request about Vessel’s optional usage analytics, email us with
-            “Vessel privacy” in the subject line. We will let you know if any additional
-            information is needed to evaluate your request.
-          </p>
-          <p>
-            Your thoughts, searches, and anything you write remain on your device. Vessel does
-            not have a server-side copy of that content.
-          </p>
-        </section>
-
-        <p class="return-link"><a href="../">Read the Privacy Policy</a></p>
+        <h2>Support</h2>
+        <dl class="contact-details">
+          <div><dt>Developer</dt><dd>Junmin Kim</dd></div>
+          <div><dt>Email</dt><dd><a href="mailto:junmin.kim.01@gmail.com">junmin.kim.01@gmail.com</a></dd></div>
+          <div><dt>Phone</dt><dd><a href="tel:+821057812585">+82 10 5781 2585</a></dd></div>
+        </dl>
+        <h2>Privacy requests</h2>
+        <p>You can ask us about privacy or request deletion of usage data collected with your consent by an earlier version. Please exclude the contents of your journal.</p>
+        <p class="return-link"><a href="../?lang=en" data-localized-link>Read the Privacy Policy</a></p>
       </article>
 
-      <article class="policy contact-page" data-contact-language="ko" hidden>
+      <article class="policy contact-page" data-language-section="ko" lang="ko" hidden>
         <header class="policy-intro">
-          <p class="eyebrow">VESSEL 지원</p>
           <h1>문의</h1>
-          <p class="contact-intro">
-            Vessel 사용 도움, 개인정보 관련 문의 또는 의견이 있으시면 연락해 주세요.
-          </p>
+          <p class="contact-intro">Vessel 사용 도움, 개인정보 관련 문의 또는 의견이 있으시면 연락해 주세요.</p>
         </header>
+        <h2>지원</h2>
+        <dl class="contact-details">
+          <div><dt>개발자</dt><dd>Junmin Kim</dd></div>
+          <div><dt>이메일</dt><dd><a href="mailto:junmin.kim.01@gmail.com">junmin.kim.01@gmail.com</a></dd></div>
+          <div><dt>전화</dt><dd><a href="tel:+821057812585">+82 10 5781 2585</a></dd></div>
+        </dl>
+        <h2>개인정보 관련 요청</h2>
+        <p>개인정보에 대해 문의하거나 이전 버전에서 동의하에 수집된 사용 분석 데이터의 삭제를 요청할 수 있습니다. 작성한 생각의 본문은 보내지 마세요.</p>
+        <p class="return-link"><a href="../?lang=ko" data-localized-link>개인정보 처리방침 보기</a></p>
+      </article>
 
-        <section>
-          <h2>지원</h2>
-          <dl class="contact-details">
-            <div>
-              <dt>개발자</dt>
-              <dd>Junmin Kim</dd>
-            </div>
-            <div>
-              <dt>이메일</dt>
-              <dd><a href="mailto:junmin.kim.01@gmail.com">junmin.kim.01@gmail.com</a></dd>
-            </div>
-            <div>
-              <dt>전화</dt>
-              <dd><a href="tel:+821057812585">+82 10 5781 2585</a></dd>
-            </div>
-          </dl>
-        </section>
+      <article class="policy contact-page" data-language-section="es" lang="es" hidden>
+        <header class="policy-intro">
+          <h1>Contacto</h1>
+          <p class="contact-intro">Si necesitas ayuda con Vessel, tienes preguntas sobre privacidad o quieres enviarnos comentarios, ponte en contacto con nosotros.</p>
+        </header>
+        <h2>Soporte</h2>
+        <dl class="contact-details">
+          <div><dt>Desarrollador</dt><dd>Junmin Kim</dd></div>
+          <div><dt>Correo electrónico</dt><dd><a href="mailto:junmin.kim.01@gmail.com">junmin.kim.01@gmail.com</a></dd></div>
+          <div><dt>Teléfono</dt><dd><a href="tel:+821057812585">+82 10 5781 2585</a></dd></div>
+        </dl>
+        <h2>Solicitudes de privacidad</h2>
+        <p>Puedes enviarnos preguntas de privacidad o solicitar la eliminación de los datos de uso recogidos con tu consentimiento en una versión anterior. Evita incluir el contenido de tu diario.</p>
+        <p class="return-link"><a href="../?lang=es" data-localized-link>Leer la política de privacidad</a></p>
+      </article>
 
-        <section>
-          <h2>개인정보 관련 요청</h2>
-          <p>
-            Vessel의 선택적 사용 분석에 관한 문의나 요청은 제목에 “Vessel 개인정보”를
-            적어 이메일로 보내 주세요. 요청을 검토하는 데 추가 정보가 필요하면 안내해
-            드리겠습니다.
-          </p>
-          <p>
-            생각, 검색어 및 사용자가 작성한 내용은 기기에 보관됩니다. Vessel은 해당
-            내용의 서버 측 사본을 보관하지 않습니다.
-          </p>
-        </section>
+      <article class="policy contact-page" data-language-section="ja" lang="ja" hidden>
+        <header class="policy-intro">
+          <h1>お問い合わせ</h1>
+          <p class="contact-intro">Vessel の使い方、プライバシーに関するご質問、ご意見については、こちらからお問い合わせください。</p>
+        </header>
+        <h2>サポート</h2>
+        <dl class="contact-details">
+          <div><dt>開発者</dt><dd>Junmin Kim</dd></div>
+          <div><dt>メール</dt><dd><a href="mailto:junmin.kim.01@gmail.com">junmin.kim.01@gmail.com</a></dd></div>
+          <div><dt>電話</dt><dd><a href="tel:+821057812585">+82 10 5781 2585</a></dd></div>
+        </dl>
+        <h2>プライバシーに関する請求</h2>
+        <p>プライバシーについてのお問い合わせや、以前のバージョンで同意を得て収集した利用状況データの削除を受け付けています。思考メモの本文は送信しないでください。</p>
+        <p class="return-link"><a href="../?lang=ja" data-localized-link>プライバシーポリシーを読む</a></p>
+      </article>
 
-        <p class="return-link"><a href="../">개인정보 처리방침 보기</a></p>
+      <article class="policy contact-page" data-language-section="zh-Hans" lang="zh-Hans" hidden>
+        <header class="policy-intro">
+          <h1>联系方式</h1>
+          <p class="contact-intro">如果你需要 Vessel 的使用帮助、有隐私问题或想提供反馈，请联系我们。</p>
+        </header>
+        <h2>支持</h2>
+        <dl class="contact-details">
+          <div><dt>开发者</dt><dd>Junmin Kim</dd></div>
+          <div><dt>电子邮件</dt><dd><a href="mailto:junmin.kim.01@gmail.com">junmin.kim.01@gmail.com</a></dd></div>
+          <div><dt>电话</dt><dd><a href="tel:+821057812585">+82 10 5781 2585</a></dd></div>
+        </dl>
+        <h2>隐私请求</h2>
+        <p>你可以咨询隐私问题，或要求删除早期版本经你同意收集的使用数据。请勿发送日记内容。</p>
+        <p class="return-link"><a href="../?lang=zh-Hans" data-localized-link>阅读隐私政策</a></p>
+      </article>
+
+      <article class="policy contact-page" data-language-section="zh-Hant" lang="zh-Hant" hidden>
+        <header class="policy-intro">
+          <h1>聯絡方式</h1>
+          <p class="contact-intro">如果你需要 Vessel 的使用協助、有隱私權問題或想提供意見，請聯絡我們。</p>
+        </header>
+        <h2>支援</h2>
+        <dl class="contact-details">
+          <div><dt>開發者</dt><dd>Junmin Kim</dd></div>
+          <div><dt>電子郵件</dt><dd><a href="mailto:junmin.kim.01@gmail.com">junmin.kim.01@gmail.com</a></dd></div>
+          <div><dt>電話</dt><dd><a href="tel:+821057812585">+82 10 5781 2585</a></dd></div>
+        </dl>
+        <h2>隱私權請求</h2>
+        <p>你可以詢問隱私權問題，或要求刪除舊版本經你同意蒐集的使用資料。請勿傳送日記內容。</p>
+        <p class="return-link"><a href="../?lang=zh-Hant" data-localized-link>閱讀隱私權政策</a></p>
       </article>
     </main>
-
-    <footer class="site-footer">
-      <p>
-        Vessel ·
-        <span data-language-label data-label-en="Support" data-label-ko="지원">Support</span>
-      </p>
-    </footer>
+    <footer class="site-footer"><p>Vessel</p></footer>
   </body>
 </html>
